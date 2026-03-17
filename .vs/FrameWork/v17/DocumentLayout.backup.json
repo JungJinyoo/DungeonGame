@@ -1,0 +1,970 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mapinfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Mapinfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\CMng.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MapInfo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\MapInfo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Dungeon_Map.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Player.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Move.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Sprite.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Over.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Menu.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Logo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\DXUTsound.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\DeviceFont.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Camera.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Collider.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Collider.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\key.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Include.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Include.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Camera.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\key.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Player.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Move.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Inventory.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Inventory.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\statinfo.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\statinfo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Status.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Player2.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Player2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonsterAi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\MonsterAi.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\GameManager.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Define.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Define.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\CMng.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Chap.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Chap.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\DeviceFont.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\DXUTsound.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Logo.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Menu.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Sprite.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Over.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\BackGd.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\BackGd.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Back.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Back.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Sound.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Mysql.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Mysql.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Sound.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\shop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\shop.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Dungeon_Map.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\bossAI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Item.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\Item.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\PROGRAM FILES (X86)\\WINDOWS KITS\\10\\INCLUDE\\10.0.26100.0\\UCRT\\MATH.H||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonserAi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\MonserAi.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\bossAI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\allUI.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\GameManager.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{BA331D2D-EED8-40EC-BC0B-5F17E8A0C0FB}|FrameWork\\FrameWork.vcxproj|solutionrelative:FrameWork\\allUI.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\M\\AppData\\Local\\Temp\\2a45033b-5d25-463f-8973-2e53c070451f_FrameWorkCollider_ST.zip.51f\\FrameWorkCollider\\FrameWork\\Player2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Main.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Main.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Main.cpp",
+              "RelativeToolTip": "FrameWork\\Main.cpp",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAK8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T18:45:23.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Over.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Over.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.cpp",
+              "RelativeToolTip": "FrameWork\\Over.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T16:38:26.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sprite.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Sprite.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.cpp",
+              "RelativeToolTip": "FrameWork\\Sprite.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T04:44:21.11Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mapinfo.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mapinfo.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Mapinfo.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mapinfo.cpp",
+              "RelativeToolTip": "FrameWork\\Mapinfo.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T05:01:20.282Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dungeon_Map.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Dungeon_Map.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.cpp",
+              "RelativeToolTip": "FrameWork\\Dungeon_Map.cpp",
+              "ViewState": "AgIAAG8AAAAAAAAAAADwv7EAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-24T07:40:02.128Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Move.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Move.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.cpp",
+              "RelativeToolTip": "FrameWork\\Move.cpp",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T00:22:00.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DeviceFont.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\DeviceFont.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.cpp",
+              "RelativeToolTip": "FrameWork\\DeviceFont.cpp",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T16:34:21.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Player.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Player.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.cpp",
+              "RelativeToolTip": "FrameWork\\Player.cpp",
+              "ViewState": "AgIAAGsBAAAAAAAAAAAgwIMBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T15:22:37.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DXUTsound.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\DXUTsound.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.cpp",
+              "RelativeToolTip": "FrameWork\\DXUTsound.cpp",
+              "ViewState": "AgIAAGMFAAAAAAAAAAAAAPICAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T03:31:58.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CMng.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\CMng.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.cpp",
+              "RelativeToolTip": "FrameWork\\CMng.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T16:38:07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MapInfo.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MapInfo.h",
+              "RelativeDocumentMoniker": "FrameWork\\MapInfo.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MapInfo.h",
+              "RelativeToolTip": "FrameWork\\MapInfo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T00:30:41.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Logo.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Logo.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.cpp",
+              "RelativeToolTip": "FrameWork\\Logo.cpp",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAIIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T04:11:15.687Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Game.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Game.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.cpp",
+              "RelativeToolTip": "FrameWork\\Game.cpp",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T12:21:42.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Menu.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Menu.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.cpp",
+              "RelativeToolTip": "FrameWork\\Menu.cpp",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAABwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T16:38:21.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Camera.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Camera.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.cpp",
+              "RelativeToolTip": "FrameWork\\Camera.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T12:43:54.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Collider.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Collider.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Collider.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Collider.cpp",
+              "RelativeToolTip": "FrameWork\\Collider.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T05:34:13.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "key.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.h",
+              "RelativeDocumentMoniker": "FrameWork\\key.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.h",
+              "RelativeToolTip": "FrameWork\\key.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-27T12:34:15.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Include.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Include.h",
+              "RelativeDocumentMoniker": "FrameWork\\Include.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Include.h",
+              "RelativeToolTip": "FrameWork\\Include.h",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T00:28:25.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Game.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.h",
+              "RelativeDocumentMoniker": "FrameWork\\Game.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Game.h",
+              "RelativeToolTip": "FrameWork\\Game.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T03:44:12.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Camera.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.h",
+              "RelativeDocumentMoniker": "FrameWork\\Camera.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Camera.h",
+              "RelativeToolTip": "FrameWork\\Camera.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T12:25:34.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "key.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\key.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\key.cpp",
+              "RelativeToolTip": "FrameWork\\key.cpp",
+              "ViewState": "AgIAAFkBAAAAAAAAAADwv2sBAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-25T04:11:16.333Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Player.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.h",
+              "RelativeDocumentMoniker": "FrameWork\\Player.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player.h",
+              "RelativeToolTip": "FrameWork\\Player.h",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T00:42:45.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Move.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.h",
+              "RelativeDocumentMoniker": "FrameWork\\Move.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Move.h",
+              "RelativeToolTip": "FrameWork\\Move.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T01:11:53.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Inventory.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.h",
+              "RelativeDocumentMoniker": "FrameWork\\Inventory.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.h",
+              "RelativeToolTip": "FrameWork\\Inventory.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-27T17:14:28.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Inventory.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Inventory.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Inventory.cpp",
+              "RelativeToolTip": "FrameWork\\Inventory.cpp",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAJMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T12:24:26.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "statinfo.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\statinfo.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.cpp",
+              "RelativeToolTip": "FrameWork\\statinfo.cpp",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAFoAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T03:55:29.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "statinfo.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.h",
+              "RelativeDocumentMoniker": "FrameWork\\statinfo.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\statinfo.h",
+              "RelativeToolTip": "FrameWork\\statinfo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw8AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T16:51:45.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Status.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Status.h",
+              "RelativeDocumentMoniker": "FrameWork\\Status.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Status.h",
+              "RelativeToolTip": "FrameWork\\Status.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T16:49:20.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Player2.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.h",
+              "RelativeDocumentMoniker": "FrameWork\\Player2.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.h",
+              "RelativeToolTip": "FrameWork\\Player2.h",
+              "ViewState": "AgIAACcAAAAAAAAAAAAuwDUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T01:01:56.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Player2.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Player2.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Player2.cpp",
+              "RelativeToolTip": "FrameWork\\Player2.cpp",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAAAEYAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T00:03:59.172Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MonsterAi.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonsterAi.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\MonsterAi.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonsterAi.cpp",
+              "RelativeToolTip": "FrameWork\\MonsterAi.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T13:50:30.124Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "GameManager.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\GameManager.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.cpp",
+              "RelativeToolTip": "FrameWork\\GameManager.cpp",
+              "ViewState": "AgIAADYAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T18:44:55.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Define.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Define.h",
+              "RelativeDocumentMoniker": "FrameWork\\Define.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Define.h",
+              "RelativeToolTip": "FrameWork\\Define.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T14:46:05.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Chap.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Chap.h",
+              "RelativeDocumentMoniker": "FrameWork\\Chap.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Chap.h",
+              "RelativeToolTip": "FrameWork\\Chap.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T03:45:01.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CMng.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.h",
+              "RelativeDocumentMoniker": "FrameWork\\CMng.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\CMng.h",
+              "RelativeToolTip": "FrameWork\\CMng.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T03:45:03.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DXUTsound.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.h",
+              "RelativeDocumentMoniker": "FrameWork\\DXUTsound.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DXUTsound.h",
+              "RelativeToolTip": "FrameWork\\DXUTsound.h",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAQwJMAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-26T16:35:50.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Logo.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.h",
+              "RelativeDocumentMoniker": "FrameWork\\Logo.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Logo.h",
+              "RelativeToolTip": "FrameWork\\Logo.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T03:44:04.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "Menu.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.h",
+              "RelativeDocumentMoniker": "FrameWork\\Menu.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Menu.h",
+              "RelativeToolTip": "FrameWork\\Menu.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-28T00:18:10.487Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Over.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.h",
+              "RelativeDocumentMoniker": "FrameWork\\Over.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Over.h",
+              "RelativeToolTip": "FrameWork\\Over.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-08-04T03:44:09.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "DeviceFont.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.h",
+              "RelativeDocumentMoniker": "FrameWork\\DeviceFont.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\DeviceFont.h",
+              "RelativeToolTip": "FrameWork\\DeviceFont.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T16:35:27.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Sprite.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.h",
+              "RelativeDocumentMoniker": "FrameWork\\Sprite.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sprite.h",
+              "RelativeToolTip": "FrameWork\\Sprite.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T16:52:47.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "BackGd.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\BackGd.h",
+              "RelativeDocumentMoniker": "FrameWork\\BackGd.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\BackGd.h",
+              "RelativeToolTip": "FrameWork\\BackGd.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T02:23:10.666Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Back.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Back.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Back.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Back.cpp",
+              "RelativeToolTip": "FrameWork\\Back.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T01:59:39.608Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Sound.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Sound.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.cpp",
+              "RelativeToolTip": "FrameWork\\Sound.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T16:38:16.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Mysql.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.h",
+              "RelativeDocumentMoniker": "FrameWork\\Mysql.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.h",
+              "RelativeToolTip": "FrameWork\\Mysql.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-28T00:18:15.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Mysql.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Mysql.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Mysql.cpp",
+              "RelativeToolTip": "FrameWork\\Mysql.cpp",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAowFYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T16:39:54.221Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Sound.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.h",
+              "RelativeDocumentMoniker": "FrameWork\\Sound.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Sound.h",
+              "RelativeToolTip": "FrameWork\\Sound.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T16:38:14.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Dungeon_Map.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.h",
+              "RelativeDocumentMoniker": "FrameWork\\Dungeon_Map.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Dungeon_Map.h",
+              "RelativeToolTip": "FrameWork\\Dungeon_Map.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-23T08:44:09.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "shop.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\shop.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\shop.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\shop.cpp",
+              "RelativeToolTip": "FrameWork\\shop.cpp",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAACQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T16:38:07.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Item.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.h",
+              "RelativeDocumentMoniker": "FrameWork\\Item.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.h",
+              "RelativeToolTip": "FrameWork\\Item.h",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAADIAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-28T03:00:44.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "bossAI.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\bossAI.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.cpp",
+              "RelativeToolTip": "FrameWork\\bossAI.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-27T12:35:36.433Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Item.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\Item.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\Item.cpp",
+              "RelativeToolTip": "FrameWork\\Item.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAFYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-28T03:00:29.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "math.h",
+              "DocumentMoniker": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\math.h",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\math.h",
+              "ToolTip": "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\math.h",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\math.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-28T01:45:10.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MonserAi.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonserAi.h",
+              "RelativeDocumentMoniker": "FrameWork\\MonserAi.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\MonserAi.h",
+              "RelativeToolTip": "FrameWork\\MonserAi.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-27T12:06:29.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "bossAI.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.h",
+              "RelativeDocumentMoniker": "FrameWork\\bossAI.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\bossAI.h",
+              "RelativeToolTip": "FrameWork\\bossAI.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-27T11:16:32.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "allUI.cpp",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.cpp",
+              "RelativeDocumentMoniker": "FrameWork\\allUI.cpp",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.cpp",
+              "RelativeToolTip": "FrameWork\\allUI.cpp",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-26T17:01:59.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "GameManager.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.h",
+              "RelativeDocumentMoniker": "FrameWork\\GameManager.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\GameManager.h",
+              "RelativeToolTip": "FrameWork\\GameManager.h",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-28T00:18:03.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "allUI.h",
+              "DocumentMoniker": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.h",
+              "RelativeDocumentMoniker": "FrameWork\\allUI.h",
+              "ToolTip": "C:\\Users\\user-pc\\Desktop\\\uD3EC\uD2B8\uD3F4\uB9AC\uC624\uC6A9\\\uB85C\uADF8\uB77C\uC774\uD06C \uAC8C\uC784\\FrameWork\\allUI.h",
+              "RelativeToolTip": "FrameWork\\allUI.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-07-26T17:02:23.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Player2.cpp",
+              "DocumentMoniker": "C:\\Users\\M\\AppData\\Local\\Temp\\2a45033b-5d25-463f-8973-2e53c070451f_FrameWorkCollider_ST.zip.51f\\FrameWorkCollider\\FrameWork\\Player2.cpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\M\\AppData\\Local\\Temp\\2a45033b-5d25-463f-8973-2e53c070451f_FrameWorkCollider_ST.zip.51f\\FrameWorkCollider\\FrameWork\\Player2.cpp",
+              "ToolTip": "C:\\Users\\M\\AppData\\Local\\Temp\\2a45033b-5d25-463f-8973-2e53c070451f_FrameWorkCollider_ST.zip.51f\\FrameWorkCollider\\FrameWork\\Player2.cpp [\uC77D\uAE30 \uC804\uC6A9]",
+              "RelativeToolTip": "..\\..\\..\\..\\M\\AppData\\Local\\Temp\\2a45033b-5d25-463f-8973-2e53c070451f_FrameWorkCollider_ST.zip.51f\\FrameWorkCollider\\FrameWork\\Player2.cpp [\uC77D\uAE30 \uC804\uC6A9]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-23T00:55:35.988Z",
+              "EditorCaption": " [\uC77D\uAE30 \uC804\uC6A9]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

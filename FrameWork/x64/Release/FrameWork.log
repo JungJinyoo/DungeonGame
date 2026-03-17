@@ -1,0 +1,123 @@
+﻿  Back.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Back.cpp'을(를) 컴파일하는 중)
+  
+  BackGd.h
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'BackGd.h'을(를) 컴파일하는 중)
+  
+  Bird.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Bird.cpp'을(를) 컴파일하는 중)
+  
+  bossAI.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'bossAI.cpp'을(를) 컴파일하는 중)
+  
+  Camera.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Camera.cpp'을(를) 컴파일하는 중)
+  
+  CMng.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'CMng.cpp'을(를) 컴파일하는 중)
+  
+  Collider.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Collider.cpp'을(를) 컴파일하는 중)
+  
+  Dungeon_Map.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Dungeon_Map.cpp'을(를) 컴파일하는 중)
+  
+  DXUTsound.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\DXUTsound.cpp(19,10): error C1083: 포함 파일을 열 수 없습니다. 'dxerr.h': No such file or directory
+  DeviceFont.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'DeviceFont.cpp'을(를) 컴파일하는 중)
+  
+  Game.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Game.cpp'을(를) 컴파일하는 중)
+  
+  GameManager.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'GameManager.cpp'을(를) 컴파일하는 중)
+  
+  Inventory.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Inventory.cpp'을(를) 컴파일하는 중)
+  
+  Item.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Item.cpp'을(를) 컴파일하는 중)
+  
+  key.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'key.cpp'을(를) 컴파일하는 중)
+  
+  Logo.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Logo.cpp'을(를) 컴파일하는 중)
+  
+  Main.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Main.cpp'을(를) 컴파일하는 중)
+  
+  Menu.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Menu.cpp'을(를) 컴파일하는 중)
+  
+  MonserAi.h
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'MonserAi.h'을(를) 컴파일하는 중)
+  
+  Move.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Move.cpp'을(를) 컴파일하는 중)
+  
+  컴파일하고 있습니다...
+  Mysql.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Mysql.cpp'을(를) 컴파일하는 중)
+  
+  Over.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Over.cpp'을(를) 컴파일하는 중)
+  
+  Player.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Player.cpp'을(를) 컴파일하는 중)
+  
+  Player2.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Player2.cpp'을(를) 컴파일하는 중)
+  
+  shop.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'shop.cpp'을(를) 컴파일하는 중)
+  
+  Sound.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Sound.cpp'을(를) 컴파일하는 중)
+  
+  Sprite.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Sprite.cpp'을(를) 컴파일하는 중)
+  
+  Mapinfo.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'Mapinfo.cpp'을(를) 컴파일하는 중)
+  
+  MonsterAi.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'MonsterAi.cpp'을(를) 컴파일하는 중)
+  
+  statinfo.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'statinfo.cpp'을(를) 컴파일하는 중)
+  
+  allUI.cpp
+C:\Users\M\Desktop\FrameWorkCollider home 3\FrameWorkCollider home (1)\FrameWork\Include.h(19,10): error C1083: 포함 파일을 열 수 없습니다. 'mysql.h': No such file or directory
+  (소스 파일 'allUI.cpp'을(를) 컴파일하는 중)
+  
